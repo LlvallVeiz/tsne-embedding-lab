@@ -1,0 +1,15 @@
+{
+  "name": "tsne-embedding-lab",
+  "version": "1.0.0",
+  "description": "t-SNE dimensionality reduction from first principles in JavaScript: perplexity-calibrated affinities, Student-t embedding, trustworthiness metrics",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/embed-blobs.js",
+    "sweep": "node examples/perplexity-sweep.js"
+  },
+  "keywords": ["tsne", "dimensionality-reduction", "manifold-learning", "visualization", "machine-learning", "from-scratch"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
